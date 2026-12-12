@@ -43,27 +43,24 @@ I also work across the stack when a project needs it: React and Angular frontend
 </p>
 
 ---
-
 ### 🚀 Featured Projects
 
-**[Incident Alert](https://github.com/pero-grubac/IncidentAlert)**: Incident reporting and moderation built on .NET microservices and event-driven messaging, with a public app and a moderation app. [Live demo](https://incident-alert-web.onrender.com) · [Moderation demo](https://incident-alert-admin.onrender.com)
+**[Incident Alert](https://github.com/pero-grubac/IncidentAlert)**: Incident reporting and moderation built on .NET microservices and event-driven messaging, with a public app and a moderation app. [Live demo](https://incident-alert-web.onrender.com) · [Moderation demo](https://incident-alert-admin.onrender.com) · [Case study](https://pero-grubac.github.io/projects/incident-alert/)
 <br/><sub>`ASP.NET` `RabbitMQ` `React` `Docker`</sub>
 
-**[Secure Forum](https://github.com/pero-grubac/Chat-room)**: Internet forum hardened with 2FA, JWT, OAuth2, a WAF and SIEM logging. Runs as containers behind an Nginx reverse proxy.
-<br/><sub>`Spring Boot` `React` `MySQL` `OAuth2` `Docker` `Nginx`</sub>
-
-**[eMobilityHub](https://github.com/pero-grubac/e-Mobility-Hub)**: Electric vehicle rental platform: four apps for clients, operators, managers and admins on one MySQL database, with analytics, PDF invoicing and CSV bulk import. [Live demo](https://emh-launcher.onrender.com)
+**[eMobilityHub](https://github.com/pero-grubac/e-Mobility-Hub)**: Electric vehicle rental platform: four apps for clients, operators, managers and admins on one MySQL database, with analytics, PDF invoicing and CSV bulk import. [Live demo](https://emh-launcher.onrender.com) · [Case study](https://pero-grubac.github.io/projects/e-mobility-hub/)
 <br/><sub>`Spring Boot` `Angular` `JSP` `MySQL` `Docker` `Nginx`</sub>
 
-**[Online Library System](https://github.com/pero-grubac/Online-Library-System)**: Distributed library platform split across several apps communicating over RMI, WebSockets and RabbitMQ, with Redis for shared state.
-<br/><sub>`Java` `RMI` `WebSocket` `RabbitMQ` `Redis`</sub>
+**[Bookstore](https://github.com/pero-grubac/bookstore-demo-api)**: Online bookshop where orders reserve stock under row locks and a Celery worker sends the confirmation e-mail, with a Redis cache and a React frontend. [Live demo](https://bookstore-web-43ha.onrender.com) · [API docs](https://bookstore-demo-api.onrender.com/docs) · [Case study](https://pero-grubac.github.io/projects/bookstore/)
+<br/><sub>`FastAPI` `Celery` `PostgreSQL` `Redis` `React` `Docker`</sub>
 
-**[Fit Forge](https://github.com/pero-grubac/fit_forge)**: Fitness app for organizing workouts and tracking progress. My first mobile app, available to download as a release build.
+**[Secure Forum](https://github.com/pero-grubac/Chat-room)**: Internet forum hardened with 2FA, JWT, OAuth2, a WAF and SIEM logging. Runs as containers behind an Nginx reverse proxy. [Case study](https://pero-grubac.github.io/projects/chat-room/)
+<br/><sub>`Spring Boot` `React` `MySQL` `OAuth2` `Docker` `Nginx`</sub>
+
+**[Fit Forge](https://github.com/pero-grubac/fit_forge)**: Fitness app for organizing workouts and tracking progress. My first mobile app, available to download as a release build. [Case study](https://pero-grubac.github.io/projects/fitforge/)
 <br/><sub>`Flutter` `Riverpod` `SQLite`</sub>
 
 [![Download](https://img.shields.io/github/v/release/pero-grubac/fit_forge?style=flat-square&label=download&color=2c5364)](https://github.com/pero-grubac/fit_forge/releases/latest)
-
-<p align="center"><sub>More projects pinned below ↓</sub></p>
 
 ---
 
