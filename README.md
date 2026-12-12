@@ -52,7 +52,7 @@ I also work across the stack when a project needs it: React and Angular frontend
 **[Secure Forum](https://github.com/pero-grubac/Chat-room)**: Internet forum hardened with 2FA, JWT, OAuth2, a WAF and SIEM logging. Runs as containers behind an Nginx reverse proxy.
 <br/><sub>`Spring Boot` `React` `MySQL` `OAuth2` `Docker` `Nginx`</sub>
 
-**[eMobilityHub](https://github.com/pero-grubac/e-Mobility-Hub)**: Electric vehicle rental platform with analytics, role-based access, PDF invoicing and CSV bulk import. Runs as containers behind an Nginx reverse proxy.
+**[eMobilityHub](https://github.com/pero-grubac/e-Mobility-Hub)**: Electric vehicle rental platform: four apps for clients, operators, managers and admins on one MySQL database, with analytics, PDF invoicing and CSV bulk import. [Live demo](https://emh-launcher.onrender.com)
 <br/><sub>`Spring Boot` `Angular` `JSP` `MySQL` `Docker` `Nginx`</sub>
 
 **[Online Library System](https://github.com/pero-grubac/Online-Library-System)**: Distributed library platform split across several apps communicating over RMI, WebSockets and RabbitMQ, with Redis for shared state.
