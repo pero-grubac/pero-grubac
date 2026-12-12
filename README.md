@@ -46,7 +46,7 @@ I also work across the stack when a project needs it: React and Angular frontend
 
 ### 🚀 Featured Projects
 
-**[Incident Alert](https://github.com/pero-grubac/IncidentAlert)**: Real-time incident tracking built on microservices and event-driven messaging, with a separate [public frontend](https://github.com/pero-grubac/IncidentAlertFrontend) and [management app](https://github.com/pero-grubac/IncidentAlertFrontend-Mangement).
+**[Incident Alert](https://github.com/pero-grubac/IncidentAlert)**: Incident reporting and moderation built on .NET microservices and event-driven messaging, with a public app and a moderation app. [Live demo](https://incident-alert-web.onrender.com) · [Moderation demo](https://incident-alert-admin.onrender.com)
 <br/><sub>`ASP.NET` `RabbitMQ` `React` `Docker`</sub>
 
 **[Secure Forum](https://github.com/pero-grubac/Chat-room)**: Internet forum hardened with 2FA, JWT, OAuth2, a WAF and SIEM logging. Runs as containers behind an Nginx reverse proxy.
