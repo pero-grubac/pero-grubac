@@ -54,7 +54,7 @@ I also work across the stack when a project needs it: React and Angular frontend
 **[Bookstore](https://github.com/pero-grubac/bookstore-demo-api)**: Online bookshop where orders reserve stock under row locks and a Celery worker sends the confirmation e-mail, with a Redis cache and a React frontend. [Live demo](https://bookstore-web-43ha.onrender.com) · [API docs](https://bookstore-demo-api.onrender.com/docs) · [Case study](https://pero-grubac.github.io/projects/bookstore/)
 <br/><sub>`FastAPI` `Celery` `PostgreSQL` `Redis` `React` `Docker`</sub>
 
-**[Secure Forum](https://github.com/pero-grubac/Chat-room)**: Internet forum hardened with 2FA, JWT, OAuth2, a WAF and SIEM logging. Runs as containers behind an Nginx reverse proxy. [Case study](https://pero-grubac.github.io/projects/chat-room/)
+**[Secure Forum](https://github.com/pero-grubac/Chat-room)**: Internet forum hardened with e-mail 2FA, JWT sessions, OAuth2, TLS on every hop, an application-level WAF and SIEM logging. [Live demo](https://chat-room-web.onrender.com) · [Case study](https://pero-grubac.github.io/projects/chat-room/)
 <br/><sub>`Spring Boot` `React` `MySQL` `OAuth2` `Docker` `Nginx`</sub>
 
 **[Fit Forge](https://github.com/pero-grubac/fit_forge)**: Fitness app for organizing workouts and tracking progress. My first mobile app, available to download as a release build. [Case study](https://pero-grubac.github.io/projects/fitforge/)
